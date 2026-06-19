@@ -3,8 +3,8 @@ import { MessageCircle, Instagram } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer className="bg-primary pl-8 text-primary-foreground mt-24">
-      <div className="container py-16">
+    <footer className="bg-primary text-primary-foreground mt-24">
+      <div className="container px-4 md:px-8 py-16">
         <div className="grid gap-10 md:grid-cols-3 md:gap-8">
           <div>
             <h3 className="font-serif text-3xl mb-3">

@@ -8,7 +8,7 @@ const Menu = () => {
       {/* HEADER */}
       <section className="bg-gradient-plum text-primary-foreground">
         <div className="container py-16 md:py-24 text-center">
-          <h1 className="font-serif text-5xl md:text-6xl mb-4">
+          <h1 className="font-serif text-primary text-5xl md:text-6xl mb-4">
             Our <span className="italic text-accent">Parfaits</span>
           </h1>
           <p className="text-primary-foreground/75 max-w-md mx-auto">

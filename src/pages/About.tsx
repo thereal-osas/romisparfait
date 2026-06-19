@@ -17,7 +17,7 @@ const About = () => {
     <Layout>
       <section className="bg-gradient-plum text-primary-foreground">
         <div className="container py-16 md:py-24 text-center">
-          <h1 className="font-serif text-5xl md:text-6xl">
+          <h1 className="font-serif text-primary text-5xl md:text-6xl">
             Meet <span className="italic text-accent">Romi</span>
           </h1>
         </div>

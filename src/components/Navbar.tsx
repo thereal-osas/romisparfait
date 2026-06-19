@@ -33,7 +33,7 @@ const Navbar = () => {
           : "bg-transparent"
       )}
     >
-      <nav className="container flex items-center justify-between px-8 py-4 md:py-5">
+      <nav className="container flex items-center justify-between px-4 md:px-8 py-4 md:py-5">
         <Link
           to="/"
           className="font-serif text-2xl md:text-3xl font-semibold text-primary tracking-tight"
