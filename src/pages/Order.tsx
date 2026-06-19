@@ -157,12 +157,12 @@ const Order = () => {
   if (success) {
     const message = encodeURIComponent(
       `Hi Romi! I just placed an order on your website.\n\n` +
-        `📋 *Order ID:* ${success.id}\n` +
-        `👤 *Name:* ${success.name}\n` +
-        `🍓 *Flavour:* ${success.flavour} ×${success.quantity}\n` +
-        `🏠 *Delivery address:* ${success.address}\n` +
-        `💰 *Total paid:* ${formatNaira(success.total)}\n\n` +
-        `I've sent the bank transfer. Please confirm when you receive it. Thank you! 🙏`
+      `📋 *Order ID:* ${success.id}\n` +
+      `👤 *Name:* ${success.name}\n` +
+      `🍓 *Flavour:* ${success.flavour} ×${success.quantity}\n` +
+      `🏠 *Delivery address:* ${success.address}\n` +
+      `💰 *Total paid:* ${formatNaira(success.total)}\n\n` +
+      `I've sent the bank transfer. Please confirm when you receive it. Thank you! 🙏`
     );
 
     return (
@@ -204,7 +204,7 @@ const Order = () => {
       {/* HEADER */}
       <section className="bg-gradient-plum text-primary-foreground">
         <div className="container py-14 md:py-20 text-center">
-          <h1 className="font-serif text-4xl md:text-6xl mb-3">
+          <h1 className="font-serif text-primary text-4xl md:text-6xl mb-3">
             Place Your <span className="italic text-accent">Order</span>
           </h1>
           <p className="text-primary-foreground/75 max-w-lg mx-auto">
@@ -426,11 +426,10 @@ const Order = () => {
                 </label>
                 <div
                   onClick={() => fileRef.current?.click()}
-                  className={`cursor-pointer border-2 border-dashed rounded-2xl p-6 text-center transition-colors ${
-                    proofFile
+                  className={`cursor-pointer border-2 border-dashed rounded-2xl p-6 text-center transition-colors ${proofFile
                       ? "border-accent bg-accent/5"
                       : "border-border hover:border-coral hover:bg-coral/5"
-                  }`}
+                    }`}
                 >
                   <input
                     ref={fileRef}
@@ -591,11 +590,10 @@ const FlavourCard = ({
   <button
     type="button"
     onClick={onClick}
-    className={`group flex items-center gap-3 text-left p-3 rounded-2xl border-2 transition-all ${
-      selected
+    className={`group flex items-center gap-3 text-left p-3 rounded-2xl border-2 transition-all ${selected
         ? "border-coral bg-coral/5 shadow-glow"
         : "border-border bg-card hover:border-accent"
-    }`}
+      }`}
   >
     <div className="w-14 h-14 rounded-xl overflow-hidden bg-secondary/60 flex items-center justify-center flex-shrink-0">
       {image ? (
@@ -620,13 +618,12 @@ const SizeOption = ({
   sub: string;
 }) => (
   <div
-    className={`p-4 rounded-2xl border-2 text-center transition-all ${
-      disabled
+    className={`p-4 rounded-2xl border-2 text-center transition-all ${disabled
         ? "border-border bg-muted/40 opacity-60 cursor-not-allowed"
         : selected
-        ? "border-coral bg-coral/5 shadow-glow"
-        : "border-border bg-card"
-    }`}
+          ? "border-coral bg-coral/5 shadow-glow"
+          : "border-border bg-card"
+      }`}
   >
     <p className="font-serif text-lg text-primary">{label}</p>
     <p className="text-xs text-muted-foreground mt-1">{sub}</p>
